@@ -114,6 +114,7 @@ section{padding:80px 6vw;position:relative;}
 .post-body .button-row{text-align:center;margin:48px 0 0;}
 .post-body .button-row .button{display:inline-block;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:14px 26px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);box-shadow:5px 5px 0 var(--brass);}
 .post-body .button-row .button:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--brass);}
+.post-body .button-row.mag-links{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:0 0 44px;}
 .post-updated{font-family:'Space Mono',monospace;font-size:11px;color:var(--concrete);margin-top:40px;border-top:1px solid rgba(16,13,12,.15);padding-top:20px;}
 .back-link{display:inline-block;margin-bottom:30px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--signal);}
 
